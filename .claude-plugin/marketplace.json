@@ -1,0 +1,8 @@
+{
+  "name": "ruflo-lean",
+  "description": "A trimmed, pinned build of Ruflo: shared memory, task board and swarm tracking, without the 400-tool overhead",
+  "owner": { "name": "LuinerA" },
+  "plugins": [
+    { "name": "ruflo-lean", "source": "./plugins/ruflo-lean", "description": "Ruflo memory, tasks and swarm tracking in 19 tools, pinned to 3.88.0, no hooks" }
+  ]
+}

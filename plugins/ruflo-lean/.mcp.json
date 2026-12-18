@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "ruflo": {
+      "command": "npx",
+      "args": ["-y", "ruflo@3.88.0", "mcp", "start"],
+      "env": {
+        "CLAUDE_FLOW_MCP_TRANSPORT": "stdio",
+        "CLAUDE_FLOW_MCP_TOOLS": "memory_store,memory_retrieve,memory_search,memory_list,memory_delete,swarm_init,swarm_status,swarm_shutdown,task_create,task_status,task_list,task_complete,task_update,task_assign,agent_spawn,agent_list,agent_status"
+      }
+    }
+  }
+}

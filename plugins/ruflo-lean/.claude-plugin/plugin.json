@@ -1,0 +1,6 @@
+{
+  "name": "ruflo-lean",
+  "description": "Lean Ruflo: 19 MCP tools (memory, tasks, swarm tracking) instead of 400, version pinned, no hooks, no extra permissions. Three agents and one skill.",
+  "version": "1.0.0",
+  "license": "MIT"
+}
